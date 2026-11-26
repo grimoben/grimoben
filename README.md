@@ -33,6 +33,10 @@ I use Boot.dev for structured, hands-on programming practice. I work through exe
 
 These images are copies of certificates issued by Boot.dev.
 
+### Build Asteroids in Python
+
+[![Boot.dev BBuild Asteroids using Python and Pygame certificate](assets/certificates/build_asteroids_using_python_and_pygame_certificate.png)](https://www.boot.dev/certificates/484d7df8-c39b-4f5e-95df-8df0eb17feba)
+
 ### Learn Object Oriented Programming in Python
 
 [![Boot.dev Learn Object Oriented Programming in Python certificate](assets/certificates/learn_object_oriented_programming_in_python_certificate.png)](https://www.boot.dev/certificates/966bbcdd-8142-41b9-b226-d57cc6561df7)
